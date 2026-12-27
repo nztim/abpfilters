@@ -42,3 +42,4 @@ accounts.google.com/gsi/$3p
 ||xn--$doc,frame
 ! Block "Sign in with Google" iframe in top right corner of websites
 ||accounts.google.com/gsi/iframe
+||*/.within.website/x/cmd/anubis/static/img/*.webp
